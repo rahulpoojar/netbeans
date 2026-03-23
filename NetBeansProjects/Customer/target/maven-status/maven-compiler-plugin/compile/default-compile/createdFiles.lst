@@ -1,0 +1,5 @@
+com\mycompany\customer\CustomerDAO\CustomerDAO.class
+com\mycompany\customer\DBUtil\DBUtil.class
+com\mycompany\customer\JakartaRestConfiguration.class
+com\mycompany\customer\resources\JakartaEE8Resource.class
+com\mycompany\customer\Customer\Customer.class

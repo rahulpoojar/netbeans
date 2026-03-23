@@ -1,0 +1,6 @@
+Bdcst_JSON\ChatMessageDecoder.class
+Bdcst_JSON\ChatEndpoint.class
+com\mycompany\broadcast_json\JakartaRestConfiguration.class
+Bdcst_JSON\ChatMessage.class
+com\mycompany\broadcast_json\resources\JakartaEE8Resource.class
+Bdcst_JSON\ChatMessageEncoder.class

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Start Page</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    </head>
+    <body>
+        
+        <h2>Java WebSocket Chat</h2>
+
+        <input type="text" id="message" placeholder="Enter message">
+        <button onclick="sendMessage()">Send</button>
+
+        <ul id="messages"></ul>
+
+        <script>
+            var ws = new WebSocket("ws://172.18.181.35:8080/Broadcast_string/chat");
+
+            ws.onmessage = function(event) {
+                var li = document.createElement("li");
+                li.textContent = event.data;
+                document.getElementById("messages").appendChild(li);
+            };
+
+            function sendMessage() {
+                var msg = document.getElementById("message").value;
+                ws.send(msg);
+                document.getElementById("message").value = "";
+            }
+        </script> 
+
+    </body>
+</html>

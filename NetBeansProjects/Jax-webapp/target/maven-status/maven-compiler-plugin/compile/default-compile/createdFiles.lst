@@ -1,0 +1,6 @@
+com\mycompany\api\ProductResource.class
+com\mycompany\api\Products.class
+com\mycompany\jax\webapp\JakartaRestConfiguration.class
+com\mycompany\jax\webapp\resources\JakartaEE8Resource.class
+com\mycompany\api\ApplicationConfig.class
+com\mycompany\api\DBConnection.class
